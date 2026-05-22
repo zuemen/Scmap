@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Data Privacy (Exclude raw HTML and unnecessary metadata)
+social-security-map/scraper/page.html
+social-security-map/data/metadata.json
+social-security-map/data/taipei_burglary.json
+
+# Only allow processed/safe JSONs to be tracked if needed for GitHub Pages
+# (Usually we'd exclude data/, but for a static site, processed data is needed)
+# !social-security-map/data/*.json
+
+# IDEs
+.vscode/
+.idea/
