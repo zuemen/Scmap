@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社會安全地圖 - 原型</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Safety AI Platform | 專業安全地圖</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --accent: #8b5cf6;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --success: #10b981;
+            --bg-dark: #020617;
+            --card-dark: #1e293b;
+            --sidebar-width: 400px;
+            --header-height: 70px;
+        }
+
+        body { 
+            margin: 0; padding: 0; 
+            font-family: 'Inter', sans-serif; 
+            background: var(--bg-dark); color: #f1f5f9;
+            display: flex; flex-direction: column; height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Header Styling */
+        header { 
+            height: var(--header-height);
+            background: rgba(15, 23, 42, 0.95); 
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #334155;
+            padding: 0 2rem; 
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+
+        .logo { font-size: 1.5rem; font-weight: 800; display: flex; align-items: center; gap: 12px; }
+        .logo span { background: linear-gradient(135deg, var(--primary), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        /* Main Layout */
+        .main-container { display: flex; flex: 1; height: calc(100vh - var(--header-height)); }
+
+        #map { flex: 1; position: relative; }
+
+        .sidebar { 
+            width: var(--sidebar-width); 
+            background: #0f172a; 
+            border-left: 1px solid #334155;
+            display: flex; flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Filter Overlay on Map */
+        .map-overlay {
+            position: absolute; top: 20px; left: 20px; z-index: 999;
+            background: rgba(15, 23, 42, 0.9); padding: 15px; border-radius: 12px;
+            border: 1px solid #334155; backdrop-filter: blur(8px);
+            width: 280px;
+        }
+
+        /* Search Bar */
+        .search-box {
+            display: flex; background: #1e293b; border-radius: 8px; padding: 8px 12px; margin-bottom: 15px;
+            border: 1px solid #334155;
+        }
+        .search-box input { background: transparent; border: none; color: white; width: 100%; outline: none; font-size: 14px; }
+
+        /* Filter Buttons */
+        .filter-group { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px; }
+        .filter-btn { 
+            font-size: 12px; padding: 6px 12px; border-radius: 20px; border: 1px solid #334155;
+            background: transparent; color: #94a3b8; cursor: pointer; transition: 0.2s;
+        }
+        .filter-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+        /* Sidebar Content */
+        .sidebar-header { padding: 1.5rem; border-bottom: 1px solid #334155; }
+        .sidebar-scroll { flex: 1; overflow-y: auto; padding: 1.5rem; }
+
+        /* News Cards (Citizen Style) */
+        .alert-card {
+            background: #1e293b; border-radius: 12px; padding: 1.25rem; margin-bottom: 1rem;
+            border-left: 4px solid var(--primary); transition: 0.3s;
+        }
+        .alert-card:hover { transform: translateX(5px); background: #2d3748; }
+        .alert-card.critical { border-left-color: var(--danger); }
+        .alert-card .meta { font-size: 12px; color: var(--text-muted); display: flex; justify-content: space-between; margin-bottom: 8px; }
+        .alert-card h3 { margin: 0 0 10px 0; font-size: 15px; line-height: 1.4; }
+        .alert-card p { font-size: 13px; color: #cbd5e1; margin: 0; }
+
+        /* Charts */
+        .stats-panel { background: #1e293b; border-radius: 12px; padding: 1rem; margin-top: 1rem; border: 1px solid #334155; }
+        
+        /* Legend */
+        .legend {
+            position: absolute; bottom: 30px; left: 20px; z-index: 999;
+            background: rgba(15, 23, 42, 0.9); padding: 12px; border-radius: 8px;
+            border: 1px solid #334155; font-size: 11px;
+        }
+        .legend-item { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; }
+        .dot { width: 10px; height: 10px; border-radius: 50%; }
+
+        .btn-action {
+            background: var(--primary); color: white; border: none; padding: 10px 20px;
+            border-radius: 8px; font-weight: 600; cursor: pointer; width: 100%;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" stroke="url(#paint0_linear)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+                <linearGradient id="paint0_linear" x1="4" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/>
+                </linearGradient>
+            </defs>
+        </svg>
+        <span>NATIONAL SAFETY AI</span>
+    </div>
+    <div style="display: flex; gap: 20px; align-items: center;">
+        <div id="live-indicator" style="font-size: 12px; color: var(--success);">● LIVE SYSTEM ACTIVE</div>
+        <button class="btn-action" style="width: auto;" onclick="locateUser()">📍 定位當前位置</button>
+    </div>
+</header>
+
+<div class="main-container">
+    <div id="map">
+        <!-- Map UI Overlays -->
+        <div class="map-overlay">
+            <div class="search-box">
+                <input type="text" placeholder="搜尋地址、街道或地區...">
+            </div>
+            <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 8px; font-weight: 600;">數據圖層切換</div>
+            <div class="filter-group">
+                <button class="filter-btn active" onclick="toggleLayer('heat')">熱點分析圖</button>
+                <button class="filter-btn active" onclick="toggleLayer('markers')">案發點位</button>
+                <button class="filter-btn" onclick="toggleLayer('safety')">安全警示區</button>
+            </div>
+            <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 8px; font-weight: 600;">案件類別過濾</div>
+            <div class="filter-group">
+                <button class="filter-btn active">全部</button>
+                <button class="filter-btn">竊盜</button>
+                <button class="filter-btn">暴力</button>
+                <button class="filter-btn">詐騙</button>
+            </div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item"><div class="dot" style="background:var(--danger)"></div> 治安案件點位</div>
+            <div class="legend-item"><div class="dot" style="background:var(--accent)"></div> AI 實時警報區域</div>
+            <div class="legend-item"><div class="dot" style="background:rgba(239, 68, 68, 0.5)"></div> 高風險密度區 (熱點)</div>
+        </div>
+    </div>
+
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h2 style="margin: 0; font-size: 1.25rem;">實時監測面板</h2>
+            <p style="margin: 5px 0 0 0; font-size: 12px; color: var(--text-muted);">正在分析 24 小時內全台社會動態...</p>
+        </div>
+        
+        <div class="sidebar-scroll">
+            <div id="alerts-container">
+                <!-- Alerts will be injected here -->
+            </div>
+
+            <div class="stats-panel">
+                <h4 style="margin: 0 0 10px 0; font-size: 14px;">治安趨勢分析 (近半年)</h4>
+                <canvas id="trendsChart" height="200"></canvas>
+            </div>
+            
+            <div style="margin-top: 20px; text-align: center;">
+                <p style="font-size: 10px; color: var(--text-muted);">數據來源：內政部警政署、各縣市警察局、AI 新聞分析</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+    // Initialize Professional Dark Map
+    const map = L.map('map', {
+        zoomControl: false,
+        attributionControl: false
+    }).setView([23.6, 121.0], 7);
+    
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png').addTo(map);
+    L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+    let markersLayer = L.layerGroup().addTo(map);
+    let heatLayer = null;
+    let userMarker = null;
+
+    // Layer Toggle Logic
+    function toggleLayer(type) {
+        const btn = event.target;
+        btn.classList.toggle('active');
+        const isActive = btn.classList.contains('active');
+        
+        if (type === 'markers') {
+            if (isActive) markersLayer.addTo(map); else map.removeLayer(markersLayer);
+        } else if (type === 'heat') {
+            if (isActive && heatLayer) heatLayer.addTo(map); else if (heatLayer) map.removeLayer(heatLayer);
+        }
+    }
+
+    function locateUser() {
+        if (!navigator.geolocation) return;
+        navigator.geolocation.getCurrentPosition(pos => {
+            const { latitude, longitude } = pos.coords;
+            map.flyTo([latitude, longitude], 15, { duration: 1.5 });
+            
+            if (userMarker) map.removeLayer(userMarker);
+            userMarker = L.circleMarker([latitude, longitude], {
+                radius: 10, fillOpacity: 1, color: 'white', weight: 3, fillColor: var(--primary)
+            }).addTo(map).bindPopup("<b>目前位置</b>").openPopup();
+            
+            L.circle([latitude, longitude], { radius: 1000, color: var(--primary), fillOpacity: 0.1 }).addTo(map);
+        });
+    }
+
+    // Load and Render Data
+    async function loadData() {
+        try {
+            // 1. Load Crime Data for Map & Heatmap
+            const resCrime = await fetch('data/taipei_burglary_geo.json');
+            const crimeData = await resCrime.json();
+            
+            const heatPoints = [];
+            crimeData.forEach(item => {
+                heatPoints.append([item.lat, item.lng, 0.5]);
+                L.circleMarker([item.lat, item.lng], {
+                    radius: 5, color: '#ef4444', fillOpacity: 0.8, weight: 1
+                }).addTo(markersLayer).bindPopup(`
+                    <div style="color:#000"><b>${item.案類}</b><br>${item.發生日期}<br>${item.發生地點}</div>
+                `);
+            });
+            
+            heatLayer = L.heatLayer(heatPoints, { radius: 25, blur: 15, max: 1.0, gradient: {0.4: 'blue', 0.6: 'cyan', 0.7: 'lime', 0.8: 'yellow', 1: 'red'} }).addTo(map);
+
+            // 2. Load AI Alerts for Sidebar
+            const resAlerts = await fetch('data/ai_extracted_news.json');
+            const alerts = await resAlerts.json();
+            const container = document.getElementById('alerts-container');
+            container.innerHTML = '';
+            
+            alerts.forEach(item => {
+                const card = document.createElement('div');
+                const isCritical = item.ai_analysis.severity === '高';
+                card.className = `alert-card ${isCritical ? 'critical' : ''}`;
+                card.innerHTML = `
+                    <div class="meta">
+                        <span>${item.ai_analysis.location}</span>
+                        <span>${item.date.split(' ')[0]}</span>
+                    </div>
+                    <h3>${item.title}</h3>
+                    <p>${item.ai_analysis.summary}</p>
+                    <div style="margin-top:10px; font-size:10px; color:var(--primary); font-weight:bold;">
+                        #${item.ai_analysis.crime_type} #AI監測
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+
+            // 3. Render Trend Chart
+            renderChart();
+        } catch (e) { console.error("Data Load Error:", e); }
+    }
+
+    function renderChart() {
+        const ctx = document.getElementById('trendsChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['1月', '2月', '3月', '4月', '5月', '6月'],
+                datasets: [{
+                    label: '住宅竊盜',
+                    data: [65, 59, 80, 81, 56, 55],
+                    borderColor: '#3b82f6',
+                    tension: 0.4,
+                    borderWidth: 2,
+                    pointRadius: 0
+                }, {
+                    label: '詐欺案件',
+                    data: [28, 48, 40, 19, 86, 27],
+                    borderColor: '#8b5cf6',
+                    tension: 0.4,
+                    borderWidth: 2,
+                    pointRadius: 0
+                }]
+            },
+            options: {
+                plugins: { legend: { display: false } },
+                scales: { 
+                    y: { display: false },
+                    x: { grid: { display: false }, ticks: { color: '#94a3b8', font: { size: 10 } } }
+                }
+            }
+        });
+    }
+
+    loadData();
+</script>
+
+</body>
+</html>
+
+</body>
+</html>

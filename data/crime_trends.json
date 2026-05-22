@@ -1,0 +1,118 @@
+[
+  {
+    "type": "住宅竊盜",
+    "data": [
+      {
+        "month": "1月",
+        "value": 189
+      },
+      {
+        "month": "2月",
+        "value": 190
+      },
+      {
+        "month": "3月",
+        "value": 187
+      },
+      {
+        "month": "4月",
+        "value": 202
+      },
+      {
+        "month": "5月",
+        "value": 193
+      },
+      {
+        "month": "6月",
+        "value": 176
+      }
+    ]
+  },
+  {
+    "type": "詐欺",
+    "data": [
+      {
+        "month": "1月",
+        "value": 144
+      },
+      {
+        "month": "2月",
+        "value": 139
+      },
+      {
+        "month": "3月",
+        "value": 154
+      },
+      {
+        "month": "4月",
+        "value": 140
+      },
+      {
+        "month": "5月",
+        "value": 128
+      },
+      {
+        "month": "6月",
+        "value": 109
+      }
+    ]
+  },
+  {
+    "type": "酒駕",
+    "data": [
+      {
+        "month": "1月",
+        "value": 108
+      },
+      {
+        "month": "2月",
+        "value": 93
+      },
+      {
+        "month": "3月",
+        "value": 73
+      },
+      {
+        "month": "4月",
+        "value": 89
+      },
+      {
+        "month": "5月",
+        "value": 102
+      },
+      {
+        "month": "6月",
+        "value": 88
+      }
+    ]
+  },
+  {
+    "type": "毒品",
+    "data": [
+      {
+        "month": "1月",
+        "value": 127
+      },
+      {
+        "month": "2月",
+        "value": 130
+      },
+      {
+        "month": "3月",
+        "value": 116
+      },
+      {
+        "month": "4月",
+        "value": 117
+      },
+      {
+        "month": "5月",
+        "value": 102
+      },
+      {
+        "month": "6月",
+        "value": 90
+      }
+    ]
+  }
+]

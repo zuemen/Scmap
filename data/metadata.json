@@ -1,0 +1,2040 @@
+{
+  "help": "",
+  "success": true,
+  "result": {
+    "categoryService": "E00",
+    "categoryDataset": "A",
+    "datasetId": 14200,
+    "identifier": "",
+    "title": "犯罪資料",
+    "description": "提供毒品、強盜、搶奪、住宅盜竊、汽車竊盜、機車竊盜、強制性交等8案類犯罪發生資料 (本資料為每季初步統計，僅供參考，正確統計數字仍以本署年度刑案統計資料為準。)(自107年10月起提供組織犯罪案類資料。)\r\n",
+    "type": "api",
+    "license": "1",
+    "cost": "free",
+    "dataProvider": "bannanng30",
+    "publisherOID": "2.16.886.101.20003.20001.20001",
+    "publisherContactName": "王琇慧",
+    "publisherContactPhone": "02-23931791#6122",
+    "publisherContactEmail": "vibe@npa.gov.tw",
+    "updateFrequency": {
+      "regularupdate": "2"
+    },
+    "dataQuality": "G",
+    "coverageStartedDate": "",
+    "coverageEndedDate": "1900-01-01",
+    "publishedDate": "2015-04-17",
+    "modifiedDate": "2026-04-22 15:40:20",
+    "spatialCoverage": "",
+    "language": "zh",
+    "relatedUrl": "",
+    "notes": "機車竊盜案件因發生地在路界、縣界等區域或報案人提供失竊地點不明確時，發生地僅顯示縣、市。",
+    "apiDocUrl": "",
+    "distribution": [
+      {
+        "resourceDescription": "10407-10409犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:11",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/0D62BDB3-2F9A-49CD-A8A3-02B2CDE4CB91/download",
+        "resourceAmount": 15876,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10801-10803犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:15",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/A74F2602-8559-4D64-B098-038C08F6B3F5/download",
+        "resourceAmount": 10276,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10510-10512犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:19",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/CFBA4E7F-DAA9-434C-9E97-074AFAC1895B/download",
+        "resourceAmount": 13886,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10701-10703犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:23",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/9F601C6C-103F-4464-9CD1-0C8ED9E94043/download",
+        "resourceAmount": 11144,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10807-10809犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:27",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/735BE24F-CA47-473F-9103-0E2B6D72DAF3/download",
+        "resourceAmount": 10166,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11204-11206犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:31",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/55D5DB82-29F7-48EF-8A52-133223F2D073/download",
+        "resourceAmount": 6525,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10904-10906犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:34",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/A4B70F9D-A749-465D-9F2E-25412ACCA506/download",
+        "resourceAmount": 9362,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10610-10612犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:38",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/25E12EC9-0F57-492F-AC7D-2D16B2237484/download",
+        "resourceAmount": 11436,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11404-11406犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:42",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/6447BAE1-805C-422B-A626-37F25D19B8D0/download",
+        "resourceAmount": 9410,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10410-10412犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:45",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/83046436-F89E-4FAF-A2DB-393BC04D6701/download",
+        "resourceAmount": 14530,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10804-10806犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:49",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/2167093B-1929-4DFB-84BF-3CCD2396567F/download",
+        "resourceAmount": 9010,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11501-11503犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/7CB07A57-01D4-4380-8B26-3E54F0723832/download",
+        "resourceAmount": 0,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11307-11309犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:53",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/3F939C71-2F36-467C-A367-4365DADFE442/download",
+        "resourceAmount": 6895,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11001-11003犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:03:57",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/4BA21222-9173-4AED-AFAA-43EB15D425E2/download",
+        "resourceAmount": 7403,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10901-10903犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:01",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/3DE014D3-7CF9-4409-969C-478D82F2041B/download",
+        "resourceAmount": 8396,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10401-10403犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:05",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/83D3726F-1791-4E3B-A880-491B4D48DB91/download",
+        "resourceAmount": 13070,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10404-10406犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:09",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/7A129F1D-2F3D-40CE-B009-4B5B5E665BF4/download",
+        "resourceAmount": 14651,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11007-11009犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:12",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/3F4680C7-5D7B-4598-A775-4D9D061CF805/download",
+        "resourceAmount": 8067,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10907-10909犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:16",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/2C04A3F9-7DF8-4E85-81E4-4DC45B327AF5/download",
+        "resourceAmount": 9153,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10507-10509犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:19",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/3432D9E8-F482-42AB-8CB6-59776EF02A20/download",
+        "resourceAmount": 15909,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11010-11012犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:22",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/96513D0F-7228-4BD3-A407-64B33D2C2573/download",
+        "resourceAmount": 7261,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11410-11412犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/3C1EADD3-FA57-4FAA-825F-682DA981C41F/download",
+        "resourceAmount": 0,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11207-11209犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:26",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/03BE5C93-0631-4542-AE0C-683463AC42BF/download",
+        "resourceAmount": 6716,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11301-11303犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:30",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/94D50258-2BA9-4F28-9604-842B7B36C9DF/download",
+        "resourceAmount": 5614,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10504-10506犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:33",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/3CB414CF-604A-4BA4-97B2-9F2E3118EDD1/download",
+        "resourceAmount": 14688,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10607-10609犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:37",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/BE7F7DAA-6E8B-4E02-A184-A36EEE77C15A/download",
+        "resourceAmount": 14590,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10704-10706犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:40",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/26641DBA-697A-4449-AF9D-B4052A985F5F/download",
+        "resourceAmount": 11802,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11401-11403犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:44",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/C831243A-E836-480E-BA06-B6B1DFCB2488/download",
+        "resourceAmount": 8137,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11004-11006犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:48",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/D6DF2449-1045-4430-917B-B8A5B99B6FAA/download",
+        "resourceAmount": 6136,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11107-11109犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:51",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/3A7C7172-AA3F-49DA-8E65-C22524F2686E/download",
+        "resourceAmount": 7529,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11210-11212犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:55",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/AD6CD6CB-78CA-4C60-9F13-C33CDB85DE66/download",
+        "resourceAmount": 5864,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11310-11312犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:04:58",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/13F498F1-6C56-4DE5-AE2C-C48FE5DC1871/download",
+        "resourceAmount": 8200,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10810-10812犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:02",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/16E811EF-B80D-4288-80AF-C4F330E020BC/download",
+        "resourceAmount": 8327,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11304-11306犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:06",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/9BCD2BBB-63FC-4FD9-8636-C96F17BD5528/download",
+        "resourceAmount": 5534,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10707-10709犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:09",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/D0760A32-193F-4DF7-9B41-CCFA3EA84A19/download",
+        "resourceAmount": 12883,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11101-11103犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:13",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/BA22BAA9-1AFA-4387-8651-D357EBCE3E61/download",
+        "resourceAmount": 6545,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10501-10503犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:17",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/45D97FFD-2852-423A-BC97-D360CE164816/download",
+        "resourceAmount": 12094,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10604-10606犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:21",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/81394739-B6C0-4B9F-944A-DEDE3860F70F/download",
+        "resourceAmount": 13429,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11110-11112犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:24",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/62702CB2-5169-44E0-8152-E16D2EC37FE5/download",
+        "resourceAmount": 5779,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10710-10712犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:28",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/55E36B01-764C-4B95-9010-E733768BD077/download",
+        "resourceAmount": 9798,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10910-10912犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:32",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/7D2D6836-B22C-4DD7-8923-EC6A0C7CEB3C/download",
+        "resourceAmount": 7644,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "10601-10603犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:35",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/5471D3D5-A525-4FDF-9E35-ED6849021A23/download",
+        "resourceAmount": 12522,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11201-11203犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:39",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/BFEF14AD-1353-4208-AC01-F3E568BCD489/download",
+        "resourceAmount": 6246,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11104-11106犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:43",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/627907FF-5A94-4B5D-BF9C-F481ABD10556/download",
+        "resourceAmount": 6311,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      },
+      {
+        "resourceDescription": "11407-11409犯罪資料",
+        "resourceField": [
+          {
+            "name": "type",
+            "description": "案類"
+          },
+          {
+            "name": "oc_year",
+            "description": "發生年度"
+          },
+          {
+            "name": "oc_data",
+            "description": "發生日期"
+          },
+          {
+            "name": "oc_county",
+            "description": "發生縣市"
+          },
+          {
+            "name": "oc_region",
+            "description": "發生鄉鎮市區"
+          }
+        ],
+        "qcLevel": "",
+        "resourceFormat": "CSV",
+        "resourceCharacterEncoding": "UTF-8",
+        "resourceQualityCheckTime": "2025-12-24 08:05:47",
+        "resourceDownloadUrl": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/AC4C5CF9-682A-450A-8405-45706B8C9588/resource/62DEC883-2424-452F-A538-F61DAA8696B6/download",
+        "resourceAmount": 9475,
+        "resourceNotes": "",
+        "resourceRequestMethod": "",
+        "resourceOasUrl": "",
+        "resourceRequestParameters": [],
+        "resourcePathParameters": []
+      }
+    ],
+    "keyword": [
+      "AI-Ready Data 詮釋資料框架指標",
+      "犯罪資料"
+    ],
+    "en": {
+      "title": "Criminal Record",
+      "description": "Providing drugs, robbery, extortion, residential burglary, motor vehicle theft, motorcycle theft, and forced sexual intercourse and other 8 types of crime data. (This data is preliminary statistics at the beginning of each quarter and is for reference only. The accurate statistical figures are still based on the annual criminal statistics data of this agency.) (Provide data on organized crime cases since October 2018.)",
+      "publisherContactName": "戴珮芸小姐",
+      "publisherContactPhone": "02-27645307",
+      "publisherContactEmail": [
+        "lune770@cib.npa.gov.tw",
+        "vibe@npa.gov.tw",
+        "moi0565@moi.gov.tw",
+        "od@moi.gov.tw"
+      ],
+      "updateFrequency": "Every March",
+      "cost": "free",
+      "notes": "When a motorcycle theft occurs in an area such as a road boundary, county boundary, or when the location of the theft is unclear, only the county and city will be displayed as the location of the theft.",
+      "keyword": [
+        "Criminal data"
+      ],
+      "resources": [
+        {
+          "description": "11007-11009 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11007-11009 crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10604-10606 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10604-10606 Criminal Record-URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10404-10406 criminal data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10404-10406 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10410-10412 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10410-10412 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10807-10809 criminal record",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10807-10809 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10901-10903 criminal data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10901-10903 crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11010-11012 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11010-11012 Crime data - URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10801-10803 crime data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10801-10803 crime data - URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10407-10409 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10407-10409 crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11104-11106 crime data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11104-11106 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10704-10706 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10704-10706 Crime Data-URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10810-10812 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10810-10812 crime data - URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11207-11209 crime data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11207-11209 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "Crime data 11210-11212",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11210-11212 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11107-11109 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11107-11109 Criminal Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10907-10909 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10907-10909 Crime Data-URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10501-10503 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10501-10503 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11004-11006 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11004-11006 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11101-11103 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11101-11103 criminal data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10504-10506 criminal information",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10504-10506 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10707-10709 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10707-10709 Criminal Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10401-10403 criminal data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10401-10403 criminal data - URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11110-11112 criminal data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11110-11112 crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10610-10612 Crime Data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10610-10612 crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10701-10703 crime records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10701-10703 Crime Information-URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11001-11003 criminal data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11001-11003 Crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10607-10609 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10607-10609 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10910-10912 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10910-10912 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11201-11203 crime data",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11201-11203 Crime Data-URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10804-10806 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10804-10806 crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10507-10509 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10507-10509 crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10904-10906 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10904-10906 crime data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10710-10712 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10710-10712 criminal data-URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10601-10603 criminal records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10601-10603 Criminal Data - URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11204-11206 criminal record",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "11204-11206 Crime Data - URL Access JSON Format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10510-10512 Criminal Records",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        },
+        {
+          "description": "10510-10512 crime data - URL access JSON format",
+          "fieldDesc": "type、oc_dt、oc_p1",
+          "note": ""
+        }
+      ]
+    },
+    "textual": 0
+  }
+}

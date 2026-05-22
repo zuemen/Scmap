@@ -1,0 +1,702 @@
+[
+  {
+    "type": "案類",
+    "oc_year": "發生年度",
+    "oc_data": "發生日期",
+    "oc_county": "發生縣市",
+    "oc_region": "發生鄉鎮市區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "桃園市",
+    "oc_region": "龜山區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "台中市",
+    "oc_region": "北屯區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "苗栗縣",
+    "oc_region": "苗栗市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "新北市",
+    "oc_region": "新店區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "台中市",
+    "oc_region": "太平區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "台北市",
+    "oc_region": "中山區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "台中市",
+    "oc_region": "龍井區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "台南市",
+    "oc_region": "西港區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "苗栗縣",
+    "oc_region": "通霄鎮"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "新北市",
+    "oc_region": "三重區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0701",
+    "oc_county": "花蓮縣",
+    "oc_region": "吉安鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "雲林縣",
+    "oc_region": "土庫鎮"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "台南市",
+    "oc_region": "鹽水區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "新北市",
+    "oc_region": "石碇區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "台中市",
+    "oc_region": "北屯區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "台北市",
+    "oc_region": "士林區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "新竹縣",
+    "oc_region": "新豐鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "新北市",
+    "oc_region": "永和區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "新北市",
+    "oc_region": "中和區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "新竹市",
+    "oc_region": "東區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "嘉義縣",
+    "oc_region": "太保市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0702",
+    "oc_county": "新北市",
+    "oc_region": "三芝區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "新北市",
+    "oc_region": "汐止區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "新北市",
+    "oc_region": "中和區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "苗栗縣",
+    "oc_region": "南庄鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "桃園市",
+    "oc_region": "大園區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "台南市",
+    "oc_region": "楠西區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "台北市",
+    "oc_region": "內湖區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "新北市",
+    "oc_region": "新莊區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "高雄市",
+    "oc_region": "大社區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "桃園市",
+    "oc_region": "平鎮區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "屏東縣",
+    "oc_region": "萬丹鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0703",
+    "oc_county": "苗栗縣",
+    "oc_region": "苗栗市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "新北市",
+    "oc_region": "三重區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "金門縣",
+    "oc_region": "金城鎮"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "台北市",
+    "oc_region": "信義區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "新北市",
+    "oc_region": "中和區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "台南市",
+    "oc_region": "佳里區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "基隆市",
+    "oc_region": "中正區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "花蓮縣",
+    "oc_region": "玉里鎮"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "台中市",
+    "oc_region": "潭子區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "雲林縣",
+    "oc_region": "古坑鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0704",
+    "oc_county": "台北市",
+    "oc_region": "萬華區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0705",
+    "oc_county": "澎湖縣",
+    "oc_region": "馬公市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0705",
+    "oc_county": "南投縣",
+    "oc_region": "信義鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0705",
+    "oc_county": "新北市",
+    "oc_region": "中和區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0705",
+    "oc_county": "新北市",
+    "oc_region": "汐止區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0705",
+    "oc_county": "嘉義縣",
+    "oc_region": "朴子市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0705",
+    "oc_county": "台南市",
+    "oc_region": "白河區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0705",
+    "oc_county": "新北市",
+    "oc_region": "蘆洲區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0706",
+    "oc_county": "台北市",
+    "oc_region": "北投區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0706",
+    "oc_county": "台南市",
+    "oc_region": "北區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0706",
+    "oc_county": "基隆市",
+    "oc_region": "七堵區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0706",
+    "oc_county": "新北市",
+    "oc_region": "蘆洲區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0706",
+    "oc_county": "新北市",
+    "oc_region": "樹林區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0706",
+    "oc_county": "屏東縣",
+    "oc_region": "屏東市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0706",
+    "oc_county": "台中市",
+    "oc_region": "北屯區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "彰化縣",
+    "oc_region": "彰化市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "台北市",
+    "oc_region": "萬華區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "雲林縣",
+    "oc_region": "崙背鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "新北市",
+    "oc_region": "永和區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "台北市",
+    "oc_region": "士林區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "台北市",
+    "oc_region": "文山區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "新竹市",
+    "oc_region": "北區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "新北市",
+    "oc_region": "淡水區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "新北市",
+    "oc_region": "三重區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "高雄市",
+    "oc_region": "楠梓區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "基隆市",
+    "oc_region": "安樂區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "彰化縣",
+    "oc_region": "大村鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "基隆市",
+    "oc_region": "安樂區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0707",
+    "oc_county": "台北市",
+    "oc_region": "萬華區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0708",
+    "oc_county": "新北市",
+    "oc_region": "深坑區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0708",
+    "oc_county": "台北市",
+    "oc_region": "文山區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0708",
+    "oc_county": "新北市",
+    "oc_region": "板橋區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0708",
+    "oc_county": "台南市",
+    "oc_region": "北區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0709",
+    "oc_county": "彰化縣",
+    "oc_region": "溪湖鎮"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0709",
+    "oc_county": "新竹市",
+    "oc_region": "北區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0709",
+    "oc_county": "新北市",
+    "oc_region": "新莊區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0709",
+    "oc_county": "新北市",
+    "oc_region": "中和區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0709",
+    "oc_county": "屏東縣",
+    "oc_region": "新園鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0709",
+    "oc_county": "台北市",
+    "oc_region": "中山區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0709",
+    "oc_county": "台中市",
+    "oc_region": "東區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "新北市",
+    "oc_region": "中和區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "新北市",
+    "oc_region": "樹林區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "新北市",
+    "oc_region": "三重區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "花蓮縣",
+    "oc_region": "花蓮市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "新北市",
+    "oc_region": "三峽區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "新北市",
+    "oc_region": "三峽區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "宜蘭縣",
+    "oc_region": "頭城鎮"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "嘉義市",
+    "oc_region": "西區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "台南市",
+    "oc_region": "安平區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0710",
+    "oc_county": "雲林縣",
+    "oc_region": "崙背鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0711",
+    "oc_county": "屏東縣",
+    "oc_region": "竹田鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0711",
+    "oc_county": "花蓮縣",
+    "oc_region": "花蓮市"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0711",
+    "oc_county": "新北市",
+    "oc_region": "板橋區"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0711",
+    "oc_county": "花蓮縣",
+    "oc_region": "瑞穗鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0711",
+    "oc_county": "雲林縣",
+    "oc_region": "二崙鄉"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0711",
+    "oc_county": "南投縣",
+    "oc_region": "埔里鎮"
+  },
+  {
+    "type": "住宅竊盜",
+    "oc_year": "104",
+    "oc_data": "0711",
+    "oc_county": "高雄市",
+    "oc_region": "鳳山區"
+  }
+]
