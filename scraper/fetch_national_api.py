@@ -41,7 +41,7 @@ def fetch_national_crime_stats():
         
         output_path = "social-security-map/data/national_crime_stats.json"
         with open(output_path, "w", encoding="utf-8") as f:
-            json.dump(crime_data[:100], f, ensure_ascii=False, indent=2) # Save first 100 for inspection
+            json.dump(crime_data, f, ensure_ascii=False, indent=2) 
             
         print(f"Saved to {output_path}")
         
