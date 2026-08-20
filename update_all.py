@@ -5,7 +5,10 @@ import sys
 def run_step(name, command):
     print(f"\n>>> Step: {name}")
     try:
-        result = subprocess.run(command, shell=True, check=True)
+        # 不使用 shell=True：命令本來就是參數 list，交給 shell 反而會讓
+        # 未來若有任何外部輸入拼進命令就直接變成命令注入；而且在 Windows 上
+        # 「list + shell=True」只會執行第一個元素、把後面的參數整個丟掉。
+        result = subprocess.run(command, check=True)
         print(f"--- {name} Completed Successfully ---")
     except subprocess.CalledProcessError as e:
         print(f"!!! Error in {name}: {e}")
